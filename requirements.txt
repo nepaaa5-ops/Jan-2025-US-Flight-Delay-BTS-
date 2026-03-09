@@ -1,0 +1,26 @@
+# Flight Delay Prediction — MSIN0097 Individual Coursework
+# Tested on Python 3.11
+
+# Data handling
+pandas==2.2.1
+numpy==1.26.4
+
+# Visualisation
+matplotlib==3.8.3
+seaborn==0.13.2
+
+# Machine learning
+scikit-learn==1.4.1
+xgboost==2.0.3
+imbalanced-learn==0.12.0
+
+# Statistical distributions (used by RandomizedSearchCV)
+scipy==1.12.0
+
+# Deep learning
+torch==2.2.1
+
+# Notebook utilities
+jupyterlab==4.1.2
+ipykernel==6.29.2
+nbformat==5.9.2
